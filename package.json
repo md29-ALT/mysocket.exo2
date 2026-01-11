@@ -1,0 +1,16 @@
+{
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npx ts-node server2.ts "
+  },
+  "dependencies": {
+    "@types/ws": "^8.18.1",
+    "ts-node": "^10.9.2",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.1"
+  }
+}
